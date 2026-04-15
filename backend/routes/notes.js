@@ -12,7 +12,7 @@ router.get("/", async (req, res) => {
 // POST ✅ THIS IS WHAT YOU ARE MISSING
 router.post("/", async (req, res) => {
   try {
-    const note = await Note.create(req.body);
+    const note = await Note.create(req.body);// hello
     res.json(note);
   } catch (err) {
     res.status(400).json({ message: err.message });
